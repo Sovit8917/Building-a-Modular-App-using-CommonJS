@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="9" failures="0" errors="0" time="0.004718129">
+    <testsuite name="tests/index.spec.js" timestamp="2026-01-06T15:15:08.986Z" hostname="0bfadda77116" tests="9" failures="0" errors="0" skipped="0" time="0.004718129">
+        <testcase classname="tests/index.spec.js" name="CommonJS Module &gt; dice module exports execute function" time="0.00167155">
+        </testcase>
+        <testcase classname="tests/index.spec.js" name="CommonJS Module &gt; dice module execute function accepts args parameter" time="0.000265165">
+        </testcase>
+        <testcase classname="tests/index.spec.js" name="CommonJS Module &gt; dice module uses Math.random and Math.floor for dice rolling" time="0.000238533">
+        </testcase>
+        <testcase classname="tests/index.spec.js" name="CommonJS Module &gt; dice module uses setInterval for timing" time="0.000183507">
+        </testcase>
+        <testcase classname="tests/index.spec.js" name="CommonJS Module &gt; dice module single roll produces correct format" time="0.000429611">
+        </testcase>
+        <testcase classname="tests/index.spec.js" name="CommonJS Module &gt; dice module handles infinite rolling" time="0.000210577">
+        </testcase>
+        <testcase classname="tests/index.spec.js" name="CommonJS Module &gt; main.js imports dice module correctly" time="0.000180221">
+        </testcase>
+        <testcase classname="tests/index.spec.js" name="CommonJS Module &gt; main.js calls dice.execute with correct parameters" time="0.000172512">
+        </testcase>
+        <testcase classname="tests/index.spec.js" name="CommonJS Module &gt; main.js executes dice module automatically" time="0.000191238">
+        </testcase>
+    </testsuite>
+</testsuites>

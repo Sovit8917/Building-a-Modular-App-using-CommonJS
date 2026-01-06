@@ -1,0 +1,17 @@
+*node_modules*
+*.tar.gz*
+*DS_Store*
+*.log
+jsonExtract.json
+jsonExtract.js
+mainout.js
+*.git*
+*.sphere-engine*
+*public*
+*.jpg
+*.png
+*.svg
+.gitignore
+.ignore
+*.zip
+report.xml
